@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebRTC Direct Demo (retired)</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1a1a1a; --muted: #555; --link: #0b5fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; --muted: #aaa; --link: #7aa7ff; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 38rem; margin: 0 auto; padding: 3rem 1rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  p { margin: 0 0 1rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>WebRTC Direct Demo has been retired</h1>
+  <p>This demo showed a browser connecting straight to a server by IP address and certificate hash, with no domain,
+    no certificate authority and no signalling server. It used libp2p's WebRTC Direct transport, and ran a chat
+    and a small Ethereum block explorer on top.</p>
+  <p>Its successor is <strong><a href="https://github.com/ethereum/kps">KPS (Key Pinned Streams)</a></strong>: the
+    same idea as a small library, with one address that works from browsers over WebRTC and from native code over
+    QUIC. The chat and explorer live on as the <a href="https://ethereum.github.io/kps/">KPS demo</a>.</p>
+  <p>For WebRTC Direct itself, see the
+    <a href="https://github.com/libp2p/specs/blob/master/webrtc/webrtc-direct.md">libp2p WebRTC Direct spec</a>.</p>
+  <p class="muted">The demo's code is still in <a href="https://github.com/voltrevo/webrtc-direct-demo">its repository</a>.</p>
+</main>
+</body>
+</html>
